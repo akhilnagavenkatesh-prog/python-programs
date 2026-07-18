@@ -1,0 +1,10 @@
+#read and write
+fp = open("test.txt", "r+")
+print("Initial pointer:", fp.tell())
+data = fp.read()
+print("Before writing:", data)
+fp.seek(0)   
+fp.write("Hi")
+fp.seek(0)
+print("After writing:", fp.read())
+fp.close()

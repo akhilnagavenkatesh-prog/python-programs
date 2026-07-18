@@ -1,0 +1,10 @@
+#read mode
+fp=open("input.txt","r")
+#print(fp.tell())
+#print(fp.read(7))
+#print(fp.tell())
+#print(fp.readline())
+print(fp.tell())
+print(fp.readlines(7))
+#print(fp.tell())
+fp.close()

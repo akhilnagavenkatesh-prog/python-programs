@@ -1,0 +1,5 @@
+#position arguments
+def sub(a,b):
+    print(a-b)
+sub(100,50)
+sub(150,45)
